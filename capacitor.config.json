@@ -1,0 +1,8 @@
+{
+  "appId": "com.scrapestudio.app",
+  "appName": "Scrape Studio",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
